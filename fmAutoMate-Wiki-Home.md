@@ -16,6 +16,9 @@ fmAutoMate does provide some very useful functionality already, but is still *ve
 
 ## fmAutoMate Authoring Issues
 
+- no update logic
+  - fmAutoMate is a simple flat(tish) file with no update logic.
+  - This means that when you update fmAutoMate you need to transfer any home-made code and data to the new version manually
 - When using the [esc] key / auto-complete function it does not recognise the difference between MBS-Function and FileMaker function properly
 - The insert cursor point is not remembered correctly, causing code to be inserted at the end
 - When inserting MBS-Functions the existing function is not cleared away properly
