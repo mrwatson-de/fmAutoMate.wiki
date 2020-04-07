@@ -1,19 +1,20 @@
-Welcome to the fmAutoMate wiki!
+![fmAutoMate logo](https://raw.githubusercontent.com/mrwatson-de/fmAutoMate/master/fmAutoMate_Logo_256_sm.png)
 
-*Work very much in progress.*
+# fmAutoMate Wiki
 
+fmAutoMate is a free  tool from MrWatson that builds on the MBS Plugin to extend your FileMaker script workspace via a context menu (in an IDE-like way).
 
-#Known Issues
+Status: 🚧 proof-of-concept 🚧 (=not alpha, not beta but sort of quagmire)
 
-fmAutoMate is in 'proof-of-concept' stage. Not alpha, not beta but sort of quagmire.
+fmAutoMate does provide some very useful functionality already, but is still *very much a work in progress*. So, of course, it has issues, which I list here for simplicity.
 
-So, of course, it has issues.
+# Known Issues
 
-##fmAutoMate end user issues
+## fmAutoMate end user issues
 
 - HotKeys 'spill' over the edge of the FileMaker scope and are still active when in other apps, causing annoying blockage of other apps' hotkeys (particularly CTRL+CMD+F - which clashes, for example, with TextMate 1.0's replace all hot key)
 
-fmAutoMate Authoring Issues
+## fmAutoMate Authoring Issues
 
 - When using the [esc] key / auto-complete function it does not recognise the difference between MBS-Function and FileMaker function properly
 - The insert cursor point is not remembered correctly, causing code to be inserted at the end
