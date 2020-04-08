@@ -10,6 +10,6 @@ fmAutoMate does provide some very useful functionality already, but is still *ve
 
 # Known Issues
 
-See the [Issues](../../issues) tab.
+See the [Issues](../issues) tab.
 
 For clarity, we're using the same issue labels as Adam Marsden, as explained in his [very good  blog article about GIT-Labels](https://blog.adam-marsden.co.uk/better-github-labels-f1360b43e0a7)
