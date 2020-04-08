@@ -1,6 +1,6 @@
 ![fmAutoMate logo](https://raw.githubusercontent.com/mrwatson-de/fmAutoMate/master/fmAutoMate_Logo_256_sm.png)
 
-# fmAutoMate Wiki
+# fmAutoMate
 
 fmAutoMate is a free  tool from MrWatson that builds on the MBS Plugin to extend your FileMaker script workspace via a context menu (in an IDE-like way).
 
