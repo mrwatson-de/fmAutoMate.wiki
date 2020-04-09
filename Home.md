@@ -8,7 +8,7 @@ Status: 🚧 proof-of-concept 🚧 (=not alpha, not beta but sort of quagmire)
 
 fmAutoMate does provide some very useful functionality already, but is still *very much a work in progress*. So, of course, it has issues.
 
-[gallery of inspiration](gallery)
+[gallery of inspiration](fmAutoMate-Gallery-of-Inspiration)
 
 
 # Known Issues
