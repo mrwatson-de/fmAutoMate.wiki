@@ -14,7 +14,7 @@ Once you have [installed fmAutoMate](#installing) just
 1. Start fmAutoMate in FileMaker
 2. Press the [fmAutoMate] button
 3. In the FileMaker script Workspace right click on a step
-4. Choose from one of the many available functions
+4. Choose from one of the [many available functions](Function-Reference)
 
 # Installing
 
