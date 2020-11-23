@@ -3,3 +3,6 @@
 # fmAutoMate
 
 Towards a FileMaker IDE
+
+* [Home](Home)
+* [Function Reference](Function Reference)
