@@ -1,4 +1,4 @@
-When you right click on some script steps, the MBS Plugin context menu appears:
+When you right click in the script step area of the Script Workspace the MBS Plugin context menu appears:
 
 - The upper half is the standard MBS Context Menu
 - The lower half (below the 'n of m selected' item) is the fmAutoMate extended Context Menu
