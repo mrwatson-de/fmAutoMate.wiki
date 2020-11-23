@@ -3,15 +3,13 @@
 The MBS Plugin context menu has two halves:
 
 - The upper half is the standard MBS Context Menu
-
 - The lower half (below the 'n of m selected' item) is the fmAutoMate extended Context Menu
-
-
 # fmAutoMate Menu
 
 The fmAutoMate menu contains core functions of the module.
 
-- the fmAutoMate Help menu (if enabled in the settings) gives a short description of each menu item.
+- the fmAutoMate Help menu gives a short description of each menu item.
+  - If missing, enable Settings > Help menu and then rebuild fmAutoMate
 - HotKeys Off/On - turns HotKeys off or on
 
 # Clipboard Menu
