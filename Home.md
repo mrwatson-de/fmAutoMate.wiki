@@ -25,4 +25,4 @@ Once you have [installed fmAutoMate](#installing) just
 
 See the [Issues](../issues) tab.
 
-For clarity, we're using the same issue labels as Adam Marsden, as explained in his [very good  blog article about GIT-Labels](https://blog.adam-marsden.co.uk/better-github-labels-f1360b43e0a7)
+(Note: For clarity in the issues, we're using the same issue labels as Adam Marsden, as explained in his [very good  blog article about GIT-Labels](https://blog.adam-marsden.co.uk/better-github-labels-f1360b43e0a7))
