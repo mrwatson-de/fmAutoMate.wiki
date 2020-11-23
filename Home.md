@@ -1,9 +1,9 @@
-fmAutoMate…
+**fmAutoMate**…
 
-- turns your FileMaker Script Workspace into a (somewhat) integrated Development Environment (IDE)
+- turns your [FileMaker](https://www.claris.com/filemaker/) Script Workspace into a (somewhat) Integrated Development Environment (IDE)
 - builds on the MBS Plugin's context menu & hotkeys to provide tools at your fingertips
 - provides some very useful functionality, but is still very much a *work in progress* - so, of course, it has [issues](#known-issues)
-- is one of many free open-source tools from [MrWatson](www.mrwatson.de)
+- is one of many free open-source tools from [MrWatson.de](https://www.mrwatson.de)
 
 Status: 🚧 proof-of-concept 🚧 (=not alpha, not beta but sort of quagmire)
 
