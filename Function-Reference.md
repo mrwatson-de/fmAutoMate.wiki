@@ -1,8 +1,12 @@
 When you right click in the script step area of the Script Workspace the MBS Plugin context menu appears:
 
+![fmAutoMate Basic Menu](fmAutoMate_BasicMenu_sm.png)
+
 - The upper half is the standard MBS Context Menu
-- The lower half (below the 'n of m selected' item) is the fmAutoMate extended Context Menu
-# fmAutoMate Menu, the functions of which are described below.
+- The lower half, below ```n of m selected```, is the fmAutoMate extended Context Menu, the functions of which are described below.
+
+
+# fmAutoMate Menu
 
 The fmAutoMate menu contains core functions of the module.
 
