@@ -1,7 +1,4 @@
-# fmAutoMate Menu Functions
-
-
-## Clipboard Menu
+# Clipboard Menu
 
 The Clipboard menu offers functions to help use the clipboard in FileMaker.
 
