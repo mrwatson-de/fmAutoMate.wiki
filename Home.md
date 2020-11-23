@@ -1,10 +1,24 @@
-fmAutoMate is a free  tool from MrWatson that builds on the MBS Plugin to extend your FileMaker script workspace via a context menu (in an IDE-like way).
+fmAutoMate…
+
+- turns your FileMaker Script Workspace into an IDE by building on the MBS Plugin's context menu
+- provides some very useful functionality, but is still very much a *work in progress* - so, of course, it has [issues](#known-issues)
+- is one of many free open-source tools from [MrWatson](www.mrwatson.de)
 
 Status: 🚧 proof-of-concept 🚧 (=not alpha, not beta but sort of quagmire)
 
-fmAutoMate does provide some very useful functionality already, but is still *very much a work in progress*. So, of course, it has issues.
+# Getting Started
 
-[gallery of inspiration](fmAutoMate-Gallery-of-Inspiration)
+Once you have [installed fmAutoMate](#installing) just
+
+1. Start fmAutoMate in FileMaker
+2. Press the [fmAutoMate] button
+3. In the FileMaker script Workspace right click on a step
+4. Choose from one of the many available functions
+
+# Installing
+
+- Get and Install the MBS Plugin for FileMaker
+- Get fmAutoMate by downloading the latest Release, or cloning or forking the repository on GitHub
 
 
 # Known Issues
