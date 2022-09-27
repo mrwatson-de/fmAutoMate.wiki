@@ -1,4 +1,6 @@
-**fmAutoMate**…
+![fmAutoMate logo](https://raw.githubusercontent.com/mrwatson-de/fmAutoMate/master/fmAutoMate_Logo_256_sm.png)
+
+# fmAutoMate
 
 - turns your [FileMaker](https://www.claris.com/filemaker/) Script Workspace into a (somewhat) Integrated Development Environment (IDE)
 - builds on the MBS Plugin's context menu & hotkeys to provide tools at your fingertips
