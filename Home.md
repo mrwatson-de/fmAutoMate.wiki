@@ -25,7 +25,7 @@ Once you have [installed fmAutoMate](#installing) just
 
 # HotKeys
 
-Here is an overview of [fmAutoMate's HotKeys](fmAutoMate's-HotKeys)
+Here is an overview of [fmAutoMate's HotKeys](fmAutoMate-HotKeys)
 
 # Known Issues
 
