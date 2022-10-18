@@ -23,6 +23,9 @@ Once you have [installed fmAutoMate](#installing) just
 - Get and Install the MBS Plugin for FileMaker
 - Get fmAutoMate by downloading the latest Release, or cloning or forking the repository on GitHub
 
+# HotKeys
+
+Here is an overview of [fmAutoMate's HotKeys](fmAutoMates-HotKeys)
 
 # Known Issues
 
