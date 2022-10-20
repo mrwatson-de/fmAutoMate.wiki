@@ -85,7 +85,7 @@ fmAutoMate has a bunch of HotKeys to accelerate navigating around your databases
   - Pressing `⌃⇧1` again in your main window, or when your main win
 - To reopen fm**A**utoMate (for example to turn HotKeys off) just press `⌃⇧A`
 
-Note: These navigation keys use `⌃⇧` (control+shift) whereas most other fmAutoMate functions use `⌃⌘` ©ntrol+command)
+Note: These navigation keys use `⌃⇧` (control+shift) whereas most other fmAutoMate functions use `⌃⌘` (control+command)
 
 
 # HotKeys
