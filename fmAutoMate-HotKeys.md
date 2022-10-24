@@ -19,6 +19,12 @@ fmAutoMate uses the following modifier key combinations
 - `⌃⌥⌘-key` for a few seldom (often inter-app) actions
 
 
+## Visual help
+
+Under construction
+
+![Keyboard-DE](https://user-images.githubusercontent.com/1243002/197636438-ce0063a3-e3d4-4c36-8099-7db904f9fd7f.svg)
+
 
 ## fmAutomate's HotKeys 18.10.2022
 
