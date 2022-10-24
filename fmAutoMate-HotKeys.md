@@ -1,3 +1,27 @@
+
+
+fmAutoMate's HotKeys are 
+
+- designed to be easy to remember
+- still in flux
+
+## Modifier Key Names
+
+- ⇧ `shift`
+- ⌃ `ctrl` or `control`
+- ⌥ `option`
+- ⌘ `command`
+
+fmAutoMate uses the following modifier key combinations
+
+- `⌃⌘-key` are the main modifiers
+- `⇧⌃⌘-key` for a modified action
+- `⌃⌥⌘-key` for a few seldom (often inter-app) actions
+
+
+
+## fmAutomate's HotKeys 18.10.2022
+
 This is a snapshot of fmAutomate's HotKeys 18.10.2022.
 
 Note: HotKeys may change, we are still reviewing the landscape.
