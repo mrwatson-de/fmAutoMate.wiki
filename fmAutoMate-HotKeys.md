@@ -5,26 +5,52 @@ fmAutoMate's HotKeys are
 - designed to be easy to remember
 - still in flux
 
-## Modifier Key Names
+The following modifier key symbols are used
 
-- ⇧ `shift`
-- ⌃ `ctrl` or `control`
-- ⌥ `option`
-- ⌘ `command`
+|  Symbol  | Key |
+|:-----------:|:---:|
+| `⇧` | `shift` |
+| `⌃` | `ctrl` / `control` |
+| `⌥` | `option` |
+| `⌘` | `command` |
 
-fmAutoMate uses the following modifier key combinations
+## fmAutoMate's Modifier Keys
 
-- `⌃⌘-key` are the main modifiers
-- `⇧⌃⌘-key` for a modified action
-- `⌃⌥⌘-key` for a few seldom (often inter-app) actions
+fmAutoMate uses three modifier key combinations
+
+| For Action         | Use Modifiers  |
+|--------------------|:--------------:|
+| [Main actions](#fmautomates-main-actions--)       | `⌃` `⌘`
+| [Navigation actions](#fmautomates-navigation-actions--) | `⇧` `⌃`
+| [Inter-App actions](#fmautomates-inter-app-actions---)  | `⌃` `⌥` `⌘`
 
 
-## Visual help
+## fmAutoMate's Main Actions `⌃` `⌘`
 
-Under construction
+fmAutoMate uses `control` + `command`, `⌃` `⌘`, for its main HotKey actions.
 
-![Keyboard-DE](https://user-images.githubusercontent.com/1243002/197636438-ce0063a3-e3d4-4c36-8099-7db904f9fd7f.svg)
+[ToDo]
 
+## fmAutoMate's Navigation Actions `⇧` `⌃`
+
+fmAutoMate's navigation actions use `shift` + `control`,  `⇧` `⌃`, and focus on a group of keys on the left of the keyboard:
+
+![fmAutoMate_navigation_shortcuts](https://user-images.githubusercontent.com/1243002/197709742-4b6ffea6-992d-422a-aa23-33e30bff90c2.svg)
+
+| Key            | Navigation Action  | Description
+|:--------------:|--------------------|--------------------|
+| `⇧` `⌃` `W`    | Window navigation  | Search & select the window you need
+| `⇧` `⌃` `2`    | Navigate to window #2 | Toggle between the front two windows
+| `⇧` `⌃` `1`    | Navigate to the main window #1 | First press bookmarks the current window. Second jumps back to it or deactivates the bookmark
+| `⇧` `⌃` `Q`    | Quick layout navigation | Search & select the layout you need
+| `⇧` `⌃` `A`    | Navigate to fmAutoMate file | Opens the fmAutoMate file
+
+
+## fmAutoMate's Inter-App actions `⌃` `⌥` `⌘` 
+
+fmAutoMate's few inter-app actions use `control` + `option` + `command`,  `⌃` `⌥` `⌘`.
+
+[ToDo]
 
 ## fmAutomate's HotKeys 18.10.2022
 
