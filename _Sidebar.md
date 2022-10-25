@@ -6,4 +6,4 @@ Towards a FileMaker IDE
 
 * [Home](Home)
 * [HotKeys](fmAutoMate-HotKeys)
-* [Function Reference](Function-Reference)
+* [Function Reference](fmAutoMate-Function-Reference)
