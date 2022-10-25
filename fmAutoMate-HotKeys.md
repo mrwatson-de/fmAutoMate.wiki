@@ -41,9 +41,9 @@ fmAutoMate's navigation actions use `shift` + `control`,  `⇧` `⌃`, and focus
 |:--------------:|--------------------|--------------------|
 | `⇧` `⌃` `W`    | Window navigation  | Search & select the window you need
 | `⇧` `⌃` `2`    | Navigate to window #2 | Toggle between the front two windows
-| `⇧` `⌃` `1`    | Navigate to the main window #1 | Activates/jumps to/deactivates the main window
+| `⇧` `⌃` `1`    | Navigate to the main window #1 | Activate / jump to / deactivate the main window
 | `⇧` `⌃` `Q`    | Quick layout navigation | Search & select the layout you need
-| `⇧` `⌃` `A`    | Navigate to fmAutoMate file | Opens the fmAutoMate file
+| `⇧` `⌃` `A`    | Navigate to fmAutoMate file | Open the fmAutoMate file
 
 
 ## fmAutoMate's Inter-App actions `⌃` `⌥` `⌘` 
