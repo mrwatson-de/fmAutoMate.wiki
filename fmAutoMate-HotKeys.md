@@ -10,7 +10,7 @@ The following modifier key symbols are used
 |  Symbol  | Key |
 |:-----------:|:---:|
 | `⇧` | `shift` |
-| `⌃` | `ctrl` / `control` |
+| `⌃` | `control` |
 | `⌥` | `option` |
 | `⌘` | `command` |
 
@@ -21,34 +21,34 @@ fmAutoMate uses three modifier key combinations
 | For Action         | Use Modifiers  |
 |--------------------|:--------------:|
 | [Main actions](#fmautomates-main-actions--)       | `⌃` `⌘`
-| [Navigation actions](#fmautomates-navigation-actions--) | `⇧` `⌃`
+| [Navigation actions](#fmautomates-navigation-actions--) | `⌃` `⇧`
 | [Inter-App actions](#fmautomates-inter-app-actions---)  | `⌃` `⌥` `⌘`
 
 
 ## fmAutoMate's Main Actions `⌃` `⌘`
 
-fmAutoMate uses `control` + `command`, `⌃` `⌘`, for its main HotKey actions.
+fmAutoMate uses `⌃` `⌘` (`control` + `command`) for its main HotKey actions:
 
 [ToDo]
 
-## fmAutoMate's Navigation Actions `⇧` `⌃`
+## fmAutoMate's Navigation Actions `⌃` `⇧`
 
-fmAutoMate's navigation actions use `shift` + `control`,  `⇧` `⌃`, and focus on a group of keys on the left of the keyboard:
+fmAutoMate uses  `⌃` `⇧` (`control` + `shift`) for its navigation HotKey actions, focussing on a group of keys on the left of the keyboard:
 
 ![fmAutoMate_navigation_shortcuts](https://user-images.githubusercontent.com/1243002/197709742-4b6ffea6-992d-422a-aa23-33e30bff90c2.svg)
 
-| Key            | Navigation Action  | Description
+| Press          | For                | In order to
 |:--------------:|--------------------|--------------------|
-| `⇧` `⌃` `W`    | Window navigation  | Search & select the window you need
-| `⇧` `⌃` `2`    | Navigate to window #2 | Toggle between the front two windows
-| `⇧` `⌃` `1`    | Navigate to the main window #1 | Activate / jump to / deactivate the main window
-| `⇧` `⌃` `Q`    | Quick layout navigation | Search & select the layout you need
-| `⇧` `⌃` `A`    | Navigate to fmAutoMate file | Open the fmAutoMate file
+| `⌃` `⇧` `W`    | **W**indow navigation  | Search for & select the window you need
+| `⌃` `⇧` `1`    | Navigate to the window #**1** | Activate / jump to / deactivate the main window
+| `⌃` `⇧` `2`    | Navigate to window #**2** | Toggle between the front two windows
+| `⌃` `⇧` `Q`    | **Q**uick layout navigation | Quickly search for & select the layout you need
+| `⌃` `⇧` `A`    | Navigate to fm**A**utoMate file | Re-open the fmAutoMate file
 
 
 ## fmAutoMate's Inter-App actions `⌃` `⌥` `⌘` 
 
-fmAutoMate's few inter-app actions use `control` + `option` + `command`,  `⌃` `⌥` `⌘`.
+fmAutoMate uses `⌃` `⌥` `⌘` (`control` + `option` + `command`) for its inter-app HotKey actions:
 
 [ToDo]
 
