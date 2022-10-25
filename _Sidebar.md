@@ -5,4 +5,5 @@
 Towards a FileMaker IDE
 
 * [Home](Home)
+* [HotKeys](HotKeys)
 * [Function Reference](Function-Reference)
