@@ -22,7 +22,7 @@ fmAutoMate uses three modifier key combinations
 |--------------------|:--------------:|
 | [Main actions](#fmautomates-main-actions--)       | `⌃` `⌘`
 | [Navigation actions](#fmautomates-navigation-actions--) | `⌃` `⇧`
-| [Inter-App actions](#fmautomates-inter-app-actions---)  | `⌃` `⌥` `⌘`
+| [Extended actions](#fmautomates-extended-actions---)  | `⌃` `⌥` `⌘`
 
 
 ## fmAutoMate's Main Actions `⌃` `⌘`
@@ -46,9 +46,9 @@ fmAutoMate uses  `⌃` `⇧` (`control` + `shift`) for its navigation HotKey act
 | `⌃` `⇧` `A`    | Navigate to fm**A**utoMate file | Re-open the fmAutoMate file
 
 
-## fmAutoMate's Inter-App actions `⌃` `⌥` `⌘` 
+## fmAutoMate's Extended Actions `⌃` `⌥` `⌘` 
 
-fmAutoMate uses `⌃` `⌥` `⌘` (`control` + `option` + `command`) for its inter-app HotKey actions:
+fmAutoMate uses `⌃` `⌥` `⌘` (`control` + `option` + `command`) for its extended (mostly inter-app) HotKey actions:
 
 [ToDo]
 
