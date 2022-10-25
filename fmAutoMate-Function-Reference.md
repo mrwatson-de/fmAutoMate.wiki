@@ -25,13 +25,13 @@ This makes it possible to transport code **directly** over a remote connection t
 
 ## Xut
 
-The Xut (XML-Cut) function cuts the selected steps out of the script and places them on the clipboard as fmxmlsnippet XML
+The `Xut` - XML-Cut - function cuts the selected steps out of the script and places them on the clipboard as fmxmlsnippet XML
 
 ## Xopy
 
-The Xopy (XML-Copy) function copies the selected steps from the script and places them on the clipboard as fmxmlsnippet XML
+The `Xopy` - XML-Copy - function copies the selected steps from the script and places them on the clipboard as fmxmlsnippet XML
 
 ## PaXte
 
-The PaXte (XML-Paste) function converts the clipboard fmxmlsnippet XML to steps and pastes them into the script
+The `PaXte` - XML-Paste - function converts the clipboard fmxmlsnippet XML to steps and pastes them into the script
 
