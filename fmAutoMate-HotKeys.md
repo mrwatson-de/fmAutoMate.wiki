@@ -33,17 +33,21 @@ fmAutoMate uses `⌃` `⌘` (`control` + `command`) for its main HotKey actions:
 
 ## fmAutoMate's Navigation Actions `⌃` `⇧`
 
-fmAutoMate uses  `⌃` `⇧` (`control` + `shift`) for its navigation HotKey actions, focussing on a group of keys on the left of the keyboard:
+fmAutoMate uses  `⌃` `⇧` (`control` + `shift`) for its navigation HotKey actions, focussing mostly on a group of keys on the left of the keyboard:
 
-![fmAutoMate_navigation_shortcuts](https://user-images.githubusercontent.com/1243002/197709742-4b6ffea6-992d-422a-aa23-33e30bff90c2.svg)
+![fmAutoMate_navigation_shortcuts_800-min](https://user-images.githubusercontent.com/1243002/197966846-db84251a-abb9-40e1-abea-78c00032c23b.png)
+
+
 
 | Press          | For                | In order to
 |:--------------:|--------------------|--------------------|
 | `⌃` `⇧` `W`    | **W**indow navigation  | Search for & select the window you need
-| `⌃` `⇧` `1`    | Navigate to the window #**1** | Activate / jump to / deactivate the main window
+| `⌃` `⇧` `1`    | Navigate to window #**1** | Activate / jump to / deactivate the main window
 | `⌃` `⇧` `2`    | Navigate to window #**2** | Toggle between the front two windows
 | `⌃` `⇧` `Q`    | **Q**uick layout navigation | Quickly search for & select the layout you need
 | `⌃` `⇧` `A`    | Navigate to fm**A**utoMate file | Re-open the fmAutoMate file
+| `⌃` `⇧` `O`    | Navigate to Layout **O**bject | Search for & select the layout object you need (IN DEV)
+| `⌃` `⇧` `F`    | Navigate to Layout **F**ield  | Search for & select the layout field you need (IN DEV)
 
 
 ## fmAutoMate's Extended Actions `⌃` `⌥` `⌘` 
