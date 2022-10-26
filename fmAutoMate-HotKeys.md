@@ -33,7 +33,7 @@ fmAutoMate uses `⌃` `⌘` (`control` + `command`) for its main HotKey actions:
 
 ## fmAutoMate's Navigation Actions `⌃` `⇧`
 
-fmAutoMate uses  `⌃` `⇧` (`control` + `shift`) for its navigation HotKey actions, focussing mostly on a group of keys on the left of the keyboard:
+fmAutoMate uses  `⌃` `⇧` (`control` + `shift`) for its navigation HotKey actions, focussing mostly on the - easily reachable - group of keys on the left of the keyboard:
 
 ![fmAutoMate_navigation_shortcuts_800-min](https://user-images.githubusercontent.com/1243002/197966846-db84251a-abb9-40e1-abea-78c00032c23b.png)
 
