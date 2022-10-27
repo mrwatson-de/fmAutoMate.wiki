@@ -3,6 +3,8 @@ This page explains how to…
 - [Insert Pseudocode](#insert-pseudocode)
 - [Create a library of snippets](#create-a-library-of-snippets)
 - [Quickly navigate between windows or layouts](#quickly-navigate-between-windows-or-layouts)
+- [Get to know the palette of tools](#get-to-know-the-palette-of-tools)
+
 
 # Insert Pseudocode
 
