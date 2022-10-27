@@ -41,73 +41,7 @@ fmAutoMate provides 3 extremely powerful extensions to your FileMaker Developmen
 
 # Getting Started
 
-Once you have [downloaded and installed fmAutoMate](#installing-fmAutoMate) you might want to try out these ideas - just a few of the many possibilities!
-
-## Insert Pseudocode - fast!
-
-1. Press `⌃⌘P` to insert some pseudo code
-   - A dialog input appears, where you can type some pseudocode
-
-       <img width="200" alt="fmAutoMate_enter_some_pseudocode_400-min" src="https://user-images.githubusercontent.com/1243002/198217203-dc93e5a4-59c4-444e-ae9f-f17d5640d8f6.png">
-
-2. Type - or insert - some pseudocode. Try this:
-   ```
-   $r=1
-   $i=1
-   $n=10
-   Loop
-       Exit Loop If [ $i>$n ]
-       $r = $r * $i
-       $i = $i + 1
-   End Loop
-   Show Custom Dialog [ $n & " factorial is " & $r ]
-   ```
-## Create a library of snippets
-
-1. Select a bit of code that you regularly use
-2. Press `⌃⌘S` to save a snippet
-   - Just give it a meaningful name and you're done
-3. Repeat with further code
-   - Script steps
-   - Scripts
-   - Layout objects
-   - Standard fields
-   - Custom Functions
-   - Whatever!
-
-When you need one of your snippets
-
-1. Press `⌃⌘L` to load a snippet
-2. Choose a file
-
-## Quickly navigate between windows or layouts
-
-fmAutoMate has a bunch of HotKeys to accelerate navigating around your databases
-
-- To **q**uickly navigate to a different layout just press `⌃⇧Q`
-- To navigate to another **w**indow just press `⌃⇧W`
-- To switch back to the previous window (window #**2**) press `⌃⇧2`
-- To bookmark and navigate to a window (main window #**1**) press `⌃⇧1`
-  - The first time you press `⌃⇧1` the current window is bookmarked
-  - Pressing `⌃⇧1` from another file will navigate back to your main window
-  - Pressing `⌃⇧1` again in your main window, or when your main win
-- To reopen fm**A**utoMate (for example to turn HotKeys off) just press `⌃⇧A`
-
-Note: These navigation keys use `⌃⇧` (control+shift) whereas most other fmAutoMate functions use `⌃⌘` (control+command)
-
-## Get to know the palette of tools
-
-1. Open a Script in the FileMaker Script Workspace 
-2. Right click on a step
-3. Take a look around
-   - Everything above the `fmAutoMate` submenu is provided by the MBS Plugin
-   - The `fmAutoMate` submenu and below is provided by fmAutoMate
-   - The various `Clipboard > …` menus provide alongside nifty Copy & Paste actions various functions to manipulate your clipboard
-   - Under `Code > …` you can find functions to analyse, manipulate and refactor your code
-   - Under `Find & Replace > …` you'll find functions and HotKeys for some very useful script workspace functionality!
-   - Under `fmAutoMate > Help` you can find a short description of each function
-
-
+Once you have [downloaded and installed fmAutoMate](#installing-fmAutoMate) you might want to try out the ideas on the [How to](How-to) page.
 
 # HotKeys
 
