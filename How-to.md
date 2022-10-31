@@ -1,6 +1,6 @@
 This page explains how to do stuff in FileMaker with fmAutoMate.
 
-Use the Pages menu to navigate to the entries.
+Use the [Pages menu to the right](#wiki-pages-box) to navigate to the entries.
 
 # Insert Pseudocode
 
