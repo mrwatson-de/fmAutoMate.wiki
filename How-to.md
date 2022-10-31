@@ -1,10 +1,6 @@
-This page explains how to…
+This page explains how to do stuff in FileMaker with fmAutoMate.
 
-- [Insert Pseudocode](#insert-pseudocode)
-- [Create a library of snippets](#create-a-library-of-snippets)
-- [Quickly navigate between windows or layouts](#quickly-navigate-between-windows-or-layouts)
-- [Get to know the palette of tools](#get-to-know-the-palette-of-tools)
-
+Use the Pages menu to navigate to the entries.
 
 # Insert Pseudocode
 
@@ -69,4 +65,42 @@ Note: These navigation keys use `⌃⇧` (control+shift) whereas most other fmAu
    - Under `Code > …` you can find functions to analyse, manipulate and refactor your code
    - Under `Find & Replace > …` you'll find functions and HotKeys for some very useful script workspace functionality!
    - Under `fmAutoMate > Help` you can find a short description of each function
+
+# Turn HotKeys On after Restarting FileMaker
+
+After closing and restarting FileMaker the fmAutoMate menu is still there, but the HotKeys have been forgotten.
+
+To turn the HotKeys back on
+
+- Right Click on a script step
+- Choose fmAutoMate > HotKeys On
+
+or
+
+  - Open fmAutoMate
+  - Click the [fmAutoMate] Button on the start page
+
+# Turn HotKeys Off if they cause Interference
+
+fmAutoMate HotKeys are currently *defined globally on your computer*, not just in FileMaker / Script Workspace.
+
+If this interferes with your other apps you can turn HotKeys off in 3 different ways:
+
+1. by pressing the extended key combination: `⌃⌘K` off `return`
+2. by opening fmAutoMate (`⇧⌃A`) and pressing the `[X HotKeys Off]` button
+3. by selecting `fmAutoMate > HotKeys Off` in the fmAutoMate context menu in the script workspace.
+
+# Roll your own functions
+
+It's not that difficult.
+
+Basically,
+
+- an fmAutoMate function is just the guts of a let statement (without the Let and the result bit)
+- you can use MBS functions to do almost anthing you want
+- there's a bunch of code blocks you can use that expand to 
+- you can store blocks of text or stuff in parameters and then reference them from within the code (saves hours of escaping text!)
+
+The best way to learn is by looking at the existing functions.
+
 
