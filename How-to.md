@@ -9,6 +9,9 @@ You can just read the documentation in the [fmAutoMate Function Reference Wiki](
 1. Open a Script in the FileMaker Script Workspace 
 2. Right click on a step
 3. Take a look at the fmAutoMate context menu
+
+   ![fmAutoMate Basic Menu](fmAutoMate_BasicMenu_sm.png)
+
    - Everything above the `fmAutoMate` submenu is provided by the MBS Plugin
    - The `fmAutoMate` submenu and below is provided by fmAutoMate
    - Under `fmAutoMate > Help` you can find a short description of each function
