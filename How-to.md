@@ -2,25 +2,21 @@ This page explains how to do stuff in FileMaker with fmAutoMate.
 
 Use the [Pages menu to the right](#wiki-pages-box) to navigate to the entries.
 
-# Insert Pseudocode
+# Get to know fmAutoMate's menus
 
-1. Press `⌃⌘P` to insert some pseudo code
-   - A dialog input appears, where you can type some pseudocode
+You can just read the documentation in the [fmAutoMate Function Reference Wiki](https://github.com/mrwatson-de/fmAutoMate/wiki/fmAutoMate-Function-Reference), or
 
-       <img width="200" alt="fmAutoMate_enter_some_pseudocode_400-min" src="https://user-images.githubusercontent.com/1243002/198217203-dc93e5a4-59c4-444e-ae9f-f17d5640d8f6.png">
+1. Open a Script in the FileMaker Script Workspace 
+2. Right click on a step
+3. Take a look at the fmAutoMate context menu
+   - Everything above the `fmAutoMate` submenu is provided by the MBS Plugin
+   - The `fmAutoMate` submenu and below is provided by fmAutoMate
+   - Under `fmAutoMate > Help` you can find a short description of each function
+     - Click it to jump to its documentation on the [fmAutoMate Function Reference Wiki](https://github.com/mrwatson-   - The various `Clipboard > …` menus provide various functions to manipulate your clipboard, particularly the nifty Xut, Xopy & PaXte actions
+   - Under `Code > …` you can find functions to analyse, manipulate and refactor your code, or load & save snippets
+   - Under `Find & Replace > …` you'll find functions and HotKeys for some very useful script workspace functionality!
+de/fmAutoMate/wiki/fmAutoMate-Function-Reference) page.
 
-2. Type - or insert - some pseudocode. Try this:
-   ```
-   $r=1
-   $i=1
-   $n=10
-   Loop
-       Exit Loop If [ $i>$n ]
-       $r = $r * $i
-       $i = $i + 1
-   End Loop
-   Show Custom Dialog [ $n & " factorial is " & $r ]
-   ```
 # Create a library of snippets
 
 1. Select a bit of code that you regularly use
@@ -54,18 +50,6 @@ fmAutoMate has a bunch of HotKeys to accelerate navigating around your databases
 
 Note: These navigation keys use `⌃⇧` (control+shift) whereas most other fmAutoMate functions use `⌃⌘` (control+command)
 
-# Get to know the palette of tools
-
-1. Open a Script in the FileMaker Script Workspace 
-2. Right click on a step
-3. Take a look around
-   - Everything above the `fmAutoMate` submenu is provided by the MBS Plugin
-   - The `fmAutoMate` submenu and below is provided by fmAutoMate
-   - The various `Clipboard > …` menus provide alongside nifty Copy & Paste actions various functions to manipulate your clipboard
-   - Under `Code > …` you can find functions to analyse, manipulate and refactor your code
-   - Under `Find & Replace > …` you'll find functions and HotKeys for some very useful script workspace functionality!
-   - Under `fmAutoMate > Help` you can find a short description of each function
-
 # Turn HotKeys On after Restarting FileMaker
 
 After closing and restarting FileMaker the fmAutoMate menu is still there, but the HotKeys have been forgotten.
@@ -86,9 +70,31 @@ fmAutoMate HotKeys are currently *defined globally on your computer*, not just i
 
 If this interferes with your other apps you can turn HotKeys off in 3 different ways:
 
-1. by pressing the extended key combination: `⌃⌘K` off `return`
+1. by pressing the extended key combination: `⌃⌘K` `off` `return`
 2. by opening fmAutoMate (`⇧⌃A`) and pressing the `[X HotKeys Off]` button
 3. by selecting `fmAutoMate > HotKeys Off` in the fmAutoMate context menu in the script workspace.
+
+# Insert Pseudocode
+
+Note: The Insert Pseudocode function needs the [latest release of the fmCheckMate-XSLT library](https://github.com/mrwatson-de/fmCheckMate-XSLT/releases/latest)
+
+1. Press `⌃⌘P` to insert some pseudo code
+   - A dialog input appears, where you can type some pseudocode
+
+       <img width="200" alt="fmAutoMate_enter_some_pseudocode_400-min" src="https://user-images.githubusercontent.com/1243002/198217203-dc93e5a4-59c4-444e-ae9f-f17d5640d8f6.png">
+
+2. Type - or insert - some pseudocode. Try this:
+   ```
+   $r=1
+   $i=1
+   $n=10
+   Loop
+       Exit Loop If [ $i>$n ]
+       $r = $r * $i
+       $i = $i + 1
+   End Loop
+   Show Custom Dialog [ $n & " factorial is " & $r ]
+   ```
 
 # Roll your own functions
 
