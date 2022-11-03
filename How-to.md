@@ -9,11 +9,10 @@ You can just read the documentation in the [fmAutoMate Function Reference Wiki](
 1. Open a Script in the FileMaker Script Workspace 
 2. Right click on a step
 3. Take a look at the fmAutoMate context menu
+   - The top half (`1 of 160 selected` and above) is provided by the MBS Plugin
+   - The bottom half (`fmAutoMate` and below) is provided by fmAutoMate
 
-   ![fmAutoMate Basic Menu](fmAutoMate_BasicMenu_sm.png)
-
-   - Everything above the `fmAutoMate` submenu is provided by the MBS Plugin
-   - The `fmAutoMate` submenu and below is provided by fmAutoMate
+      ![fmAutoMate Basic Menu](fmAutoMate_BasicMenu2_sm.png)
    - Under `fmAutoMate > Help` you can find a short description of each function
      - Click it to jump to its documentation on the [fmAutoMate Function Reference Wiki](https://github.com/mrwatson-   - The various `Clipboard > …` menus provide various functions to manipulate your clipboard, particularly the nifty Xut, Xopy & PaXte actions
    - Under `Code > …` you can find functions to analyse, manipulate and refactor your code, or load & save snippets
