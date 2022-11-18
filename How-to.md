@@ -2,6 +2,17 @@ This page explains how to do stuff in FileMaker with fmAutoMate.
 
 Use the [Pages menu to the right](#wiki-pages-box) to navigate to the entries.
 
+
+# Turn fmAutoMate on
+
+The first time…
+
+1. Open fmAutoMate
+2. Press the big green [fmAutoMate] button
+
+After that you only need to [turn HotKeys back on](#turn-hotkeys-on).
+
+
 # Get to know fmAutoMate's menus
 
 You can just read the documentation in the [fmAutoMate Function Reference Wiki](https://github.com/mrwatson-de/fmAutoMate/wiki/fmAutoMate-Function-Reference), or
@@ -52,9 +63,9 @@ fmAutoMate has a bunch of HotKeys to accelerate navigating around your databases
 
 Note: These navigation keys use `⌃⇧` (control+shift) whereas most other fmAutoMate functions use `⌃⌘` (control+command)
 
-# Turn HotKeys On after Restarting FileMaker
+# Turn HotKeys On
 
-After closing and restarting FileMaker the fmAutoMate menu is still there, but the HotKeys have been forgotten.
+After closing and restarting FileMaker the fmAutoMate menu is retained, but the HotKeys are, sadly, forgotten.
 
 To turn the HotKeys back on
 
