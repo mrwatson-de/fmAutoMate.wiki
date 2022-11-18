@@ -98,6 +98,15 @@ Note: The Insert Pseudocode function needs the [latest release of the fmCheckMat
    Show Custom Dialog [ $n & " factorial is " & $r ]
    ```
 
+**Please Note**
+
+- The Insert Pseudocode function has some important limitations.
+- It works on one line at a time.
+- It can thus only handle single-line calculations.
+- It can't handle calculations containing a ']'.
+- If it can't handle a line it inserts it as a comment
+- If it fails to paste steps, remove any multiline calculations/steps and try again
+
 # Roll your own functions
 
 It's not that difficult.
