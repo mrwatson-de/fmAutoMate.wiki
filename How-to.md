@@ -118,6 +118,61 @@ Note: The Insert Pseudocode function needs the [latest release of the fmCheckMat
 - If it can't handle a line it inserts it as a comment
 - If it fails to paste steps, remove any multiline calculations/steps and try again
 
+# Insert a History Comment
+
+fmAutoMate's `Code > Insert > History Comment` function makes documenting changes really slick:
+
+- Just press `⌃` `⌘` `H`
+- A dialog appears, where you can input
+  - A comment
+  - A preferred memory duration
+  - Your preferred name/handle
+  - Your preferred date format
+  - Your preferred optional line prefix, like `@history `
+
+When you click OK, fmAutoMate
+
+- inserts a script comment formatted like this:
+
+  `«prefix»` `«date»` `«name»` `«comment»`
+
+Moreover, fmAutoMate 
+
+- remembers your preferences (so the next time your preferences are automagically preset!)
+- remembers the comment for the duration you set (so you can reinsert the same comment into multiple places!)
+
+# Make your History Comments more Expressive
+
+This is how I format FileMaker script comments to be compatible with GitHub documentation:
+
+- I format my history comments as markdown to work well with GitHub
+- I use MBS `Copy Selection` to copy the script step text and paste into 
+  - GitHub commit messages
+  - GitHub release documentation
+  - GitHub issues documentation
+  - GitHub Wiki documentation and correspondence (tweets)
+- I create multiple line comments with an optional summary on the first line and (markdown) list items on following lines
+  - The main line (starting with a FileMaker `#` comment symbol) is displayed automatically as a heading
+  - The list items (starting with a `-`) are displayed as a list
+- I use my GitHub handle `@mrwatson-de`
+  - This is automatically converted to a link to my GitHub user page
+- I use [GitHub referencing styles to automatically link to issues](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/autolinked-references-and-urls)
+
+For example
+
+```
+# 20221027 @mrwatson-de v0.43
+- Improved Menus and HotKeys (tidied up & simplified)
+- Added #16 Extended HotKeys, `⌃⌘K`
+```
+is rendered as
+
+# 20221027 [@mrwatson-de](https://github.com/mrwatson-de) v0.43
+- Improved Menus and HotKeys (tidied up & simplified)
+- Added [#16](https://github.com/mrwatson-de/fmAutoMate/issues/16) Extended HotKeys, `⌃⌘K`
+
+Note: This style of documentation is particularly useful when working with GitHub, and may have limited traction for yourself in other situations.
+
 # Roll your own functions
 
 It's not that difficult.
