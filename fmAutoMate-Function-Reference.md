@@ -59,9 +59,32 @@ Menus
 
 The fmAutoMate menu contains core functions of the module.
 
-- the fmAutoMate Help menu gives a short description of each menu item.
-  - If missing, enable Settings > Help menu and then rebuild fmAutoMate
-- HotKeys Off/On - turns HotKeys off or on
+## fmAutoMate > Help… Menu
+
+The fmAutoMate Help menu gives a short description of each menu item.
+
+Note:
+- If the fmAutoMate > Help… Menu is missing, enable Settings > Help menu and then rebuild fmAutoMate
+
+## fmAutoMate > HotKeys On
+
+Turns the HotKeys on
+
+## fmAutoMate > HotKeys Off
+
+Turns the HotKeys off
+
+## fmAutoMate > Repeat Last Function
+
+Repeats the last function, if possible
+
+## fmAutoMate > Open fmAutoMate Wiki Documentation on GitHub
+
+Opens the Wiki documentation page
+
+## fmAutoMate > Open fmAutoMate Repo
+
+Opens the Open fmAutoMate repository page on GitHub
 
 
 ## fmAutoMate > Services Menu
@@ -103,6 +126,32 @@ The Clipboard Copy Menu offers several options for quickly copying some element 
 
 The Clipboard Paste Menu provides various paste functions
 
+
+
+## Clipboard Paste > Paste 1 line
+
+Pastes a single line from the clipboard one at a time.
+
+## Clipboard Paste > Paste 1 line¶
+
+Pastes a single line including a return character from the clipboard one at a time.
+
+## Clipboard Paste > Paste Steps from [ Copied Buttons ]
+
+Copy a button or two in layout mode, then with this function paste the button-steps into a script.
+
+## Clipboard Paste > Paste Perform Script [ Copied Script ]
+
+Copy a script, then with this function paste a `Perform Script` step that calls that script.
+
+## Clipboard Paste > Paste Perform Script on Server [ Copied Script ]
+
+Copy a script, then with this function paste a `Perform Script on Server` step that calls that script.
+
+## Clipboard Paste > Paste Steps to Set to "" [ Copied Variable/Field names ]
+
+Copy a list of variable or field names, then with this function paste code to reset those  variables/fields.
+
 # Clipboard Transform Menu
 
 If your clipboard doesn't quite contain what you want, the Clipboard Transform Menu may be able to shake into the form you need!
@@ -120,9 +169,31 @@ Functions to transform the clipboard using fmCheckMate
 
 ## Code > Analyse Menu
 
+Analyse your code.
+
+## Code > Analyse > Inspect fmxmlsnippet
+
+Simply adds a comment after the selected code to show the xml of the code. 
+
 ## Code > Fix Menu
 
+Fix code in a single click.
+
+## Code > Fix > Uncomment broken calculations
+
+Have you pasted something in and it broke - because a referenced thing, a custom function or the like was missing?
+
+Now you've added the missing reference, and need to fix all the steps which have been commented out?
+
+Use this function to remove all the /* comment markers */ and fix a bunch of code in one click!
+
 ## Code > Insert Menu
+
+Insert code into your script.
+
+## Code > Insert > Insert Script Pseudocode
+
+Opens a dialog and lets you type or paste in pseudocode.
 
 ## Code > Multiply Menu
 
