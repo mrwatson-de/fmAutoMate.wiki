@@ -71,6 +71,7 @@ fmAutoMate uses  `⌃` `⇧` (`control` + `shift`) for its navigation HotKey act
 | `⌃` `⇧` `W`    | **W**indow navigation  | Search for & select the window you need
 | `⌃` `⇧` `1`    | Navigate to window #**1** | Activate / jump to / deactivate the main window
 | `⌃` `⇧` `2`    | Navigate to window #**2** | Toggle between the front two windows
+| `⌃` `⇧` `3`    | Navigate to window #**3** | Rotates the front three windows
 | `⌃` `⇧` `Q`    | **Q**uick layout navigation | Quickly search for & select the layout you need
 | `⌃` `⇧` `A`    | Navigate to fm**A**utoMate file | Re-open the fmAutoMate file
 | `⌃` `⇧` `O`    | Navigate to Layout **O**bject | Search for & select the layout object you need (IN DEV)
