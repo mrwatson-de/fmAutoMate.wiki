@@ -34,7 +34,7 @@ fmAutoMate uses three modifier key combinations
 
 fmAutoMate uses `⌃` `⌘` (`control` + `command`) for its main HotKey actions:
 
-![fmAutoMate_main_shortcuts_800-min](https://user-images.githubusercontent.com/1243002/198205856-fd00586b-5321-4c4a-8014-5ac9af9867e0.png)
+![fmAutoMate_main_shortcuts_800-min](images/fmAutoMate_main_shortcuts_800-min.png)
 
 | Press          | For                | In order to        | fmAutoMate menu path   |
 |:--------------:|--------------------|--------------------|------------------------|
@@ -64,8 +64,7 @@ fmAutoMate uses `⌃` `⌘` (`control` + `command`) for its main HotKey actions:
 ## fmAutoMate's Navigation Action HotKeys `⌃` `⇧`
 
 fmAutoMate uses  `⌃` `⇧` (`control` + `shift`) for its navigation HotKey actions, focussing mostly on the - easily reachable - group of keys on the left of the keyboard:
-
-![fmAutoMate_navigation_shortcuts_800-min](https://user-images.githubusercontent.com/1243002/197966846-db84251a-abb9-40e1-abea-78c00032c23b.png)
+![fmAutoMate_navigation_shortcuts_800-min](images/fmAutoMate_navigation_shortcuts_800-min.png)
 
 | Press          | For                | In order to
 |:--------------:|--------------------|--------------------|
