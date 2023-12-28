@@ -38,7 +38,7 @@ Legend
 | `⌘`  | `command` |
 | `⏎`  | `return` |
 
-## fmAutoMate's Main Action HotKeys `⌃⌘`
+## fmAutoMate Main HotKeys `⌃⌘`
 
 fmAutoMate uses `⌃⌘` (`control` + `command`) for its main HotKey actions:
 
@@ -70,7 +70,7 @@ fmAutoMate uses `⌃⌘` (`control` + `command`) for its main HotKey actions:
 ||||
 | `⌃⌘ K`    | HotKeys | Show the HotKeys menu | HotKeys > Extended HotKeys
 
-## fmAutoMate's Extended HotKeys `⌃⌘ K` 
+## fmAutoMate Extended HotKeys `⌃⌘ K` 
 
 To show fmAutoMate's Extended HotKey Dialog press `⌃⌘ K`
 
@@ -88,7 +88,7 @@ For example:
 
 
 
-## fmAutoMate's Navigation Action HotKeys `⌃⇧`
+## fmAutoMate's Navigation HotKeys `⌃⇧`
 
 fmAutoMate uses  `⌃⇧` (`control` + `shift`) for its navigation HotKey actions, focussing mostly on the - easily reachable - group of keys on the left of the keyboard:
 ![fmAutoMate_navigation_shortcuts_800-min](images/fmAutoMate_navigation_shortcuts_800-min.png)
@@ -103,7 +103,8 @@ fmAutoMate uses  `⌃⇧` (`control` + `shift`) for its navigation HotKey action
 | `⌃⇧ A`    | Navigate to fm**A**utoMate file | Re-open the fmAutoMate file
 | `⌃⇧ O`    | Navigate to Layout **O**bject | Search for & select the layout object you need (IN DEV)
 | `⌃⇧ F`    | Navigate to Layout **F**ield  | Search for & select the layout field you need (IN DEV)
-## fmAutoMate's Seldom Action HotKeys `⌃⌥⌘` 
+
+## fmAutoMate Seldom Action HotKeys `⌃⌥⌘` 
 
 fmAutoMate uses `⌃⌥⌘` (`control` + `option` + `command`) for its seldom (mostly inter-app) HotKey actions:
 
