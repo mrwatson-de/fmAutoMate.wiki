@@ -78,7 +78,7 @@ You can then choose a function with the mouse, or by typing an action's shortcut
 
 For example:
 
-| In this situation                | Press                          | In order to
+| In this context                  | Press                          | In order to
 |----------------------------------|--------------------------------|--------------------|
 | When cursor is in a field        | `⌃⌘ K` then `c` `c` `c` `⏎`    | copy the current column
 | After copying a multi-line text  | `⌃⌘ K` then `v` `1` `⏎`            | paste the next line of the clipboard
