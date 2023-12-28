@@ -74,7 +74,7 @@ fmAutoMate uses `⌃⌘` (`control` + `command`) for its main HotKey actions:
 
 To show fmAutoMate's Extended HotKey Dialog press `⌃⌘ K`
 
-You can then choose a function with the mouse, or by typing the shortcut characters.
+You can then choose a function with the mouse, or by typing an action's shortcut characters.
 
 For example:
 
