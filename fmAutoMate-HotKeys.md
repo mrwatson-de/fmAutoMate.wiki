@@ -81,7 +81,7 @@ For example:
 | In this situation                | Press                          | In order to
 |----------------------------------|--------------------------------|--------------------|
 | When cursor is in a field        | `⌃⌘ K` then `c` `c` `c` `⏎`    | copy the current column
-| After copying a multi-line text  | `⌃⌘ K` then `v` `⏎`            | paste the next line of the clipboard
+| After copying a multi-line text  | `⌃⌘ K` then `v` `1` `⏎`            | paste the next line of the clipboard
 | After copying a multi-line text  | `⌃⌘ K` then `v` `v` `⏎`        | paste the next line of the clipboard including a return
 
 
