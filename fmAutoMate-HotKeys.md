@@ -36,6 +36,7 @@ Legend
 | `⌃`  | `control` |
 | `⌥`  | `option` |
 | `⌘`  | `command` |
+| `⏎`  | `return` |
 
 ## fmAutoMate's Main Action HotKeys `⌃⌘`
 
@@ -45,8 +46,6 @@ fmAutoMate uses `⌃⌘` (`control` + `command`) for its main HotKey actions:
 
 | Press          | For                | In order to        | fmAutoMate menu path   |
 |:--------------:|--------------------|--------------------|------------------------|
-| `⌃⌘ K`    | HotKeys | Show the HotKeys menu | HotKeys > Extended HotKeys
-||||
 | `⌃⌘ X`    | Xut  | Cut and convert to XML | Clipboard > Xut
 | `⌃⌘ C`    | Xopy | Copy and convert to XML | Clipboard > Xopy
 | `⌃⌘ V`    | PaXte | Convert from XML and paste | Clipboard > PaXte
@@ -68,6 +67,25 @@ fmAutoMate uses `⌃⌘` (`control` + `command`) for its main HotKey actions:
 | `⌃⌘ U`    | Open **U**RL | Open a URL | (under review)
 ||||
 | `⌃⌘ F12`  | Repeat | Repeats the last action again (under review) | fmAutoMate > Repeat Last Function
+||||
+| `⌃⌘ K`    | HotKeys | Show the HotKeys menu | HotKeys > Extended HotKeys
+
+## fmAutoMate's Extended HotKeys `⌃⌘ K` 
+
+To show fmAutoMate's Extended HotKey Dialog press `⌃⌘ K`
+
+You can then choose a function with the mouse, or by typing the shortcut characters.
+
+For example:
+
+| In this situation                | Press                          | In order to
+|----------------------------------|--------------------------------|--------------------|
+| When cursor is in a field        | `⌃⌘ K` then `c` `c` `c` `⏎`    | copy the current column
+| After copying a multi-line text  | `⌃⌘ K` then `v` `⏎`            | paste the next line of the clipboard
+| After copying a multi-line text  | `⌃⌘ K` then `v` `v` `⏎`        | paste the next line of the clipboard including a return
+
+
+
 
 
 ## fmAutoMate's Navigation Action HotKeys `⌃⇧`
@@ -85,29 +103,11 @@ fmAutoMate uses  `⌃⇧` (`control` + `shift`) for its navigation HotKey action
 | `⌃⇧ A`    | Navigate to fm**A**utoMate file | Re-open the fmAutoMate file
 | `⌃⇧ O`    | Navigate to Layout **O**bject | Search for & select the layout object you need (IN DEV)
 | `⌃⇧ F`    | Navigate to Layout **F**ield  | Search for & select the layout field you need (IN DEV)
-
-
-
 ## fmAutoMate's Seldom Action HotKeys `⌃⌥⌘` 
 
 fmAutoMate uses `⌃⌥⌘` (`control` + `option` + `command`) for its seldom (mostly inter-app) HotKey actions:
 
 [ToDo]
-
-## fmAutoMate's Extended HotKeys `⌃⌘ K` 
-
-To show fmAutoMate's Extended HotKey Dialog press `⌃⌘ K`
-
-You can then choose a function with the mouse, or by typing the shortcut characters.
-
-For example:
-
-| Press       | When                | In order to
-|-------------|--------------------|--------------------|
-| `⌃⌘ K` then `c` `c` `c` `⏎`    | when cursor is in a field  | Copy the current column
-| `⌃⌘ K` then `v` `⏎`            | after copying a multi-line text  | To paste the next line of the clipboard
-| `⌃⌘ K` then `v` `v` `⏎`        | after copying a multi-line text  | To paste the next line of the clipboard including a return
-
 
 ## fmAutomate's HotKeys 18.10.2022
 
