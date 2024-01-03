@@ -95,11 +95,11 @@ fmAutoMate uses  `⌃⇧` (`control` + `shift`) for its navigation HotKey action
 
 | Press       | For                | In order to
 |:-----------:|--------------------|--------------------|
-| `⌃⇧ W`    | **W**indow navigation  | Search for & select the window you need
 | `⌃⇧ 1`    | Navigate to window #**1** | Activate / jump to / deactivate the main window
 | `⌃⇧ 2`    | Navigate to window #**2** | Toggle between the front two windows
 | `⌃⇧ 3`    | Navigate to window #**3** | Rotates the front three windows
 | `⌃⇧ Q`    | **Q**uick layout navigation | Quickly search for & select the layout you need
+| `⌃⇧ W`    | **W**indow navigation  | Search for & select the window you need
 | `⌃⇧ A`    | Navigate to fm**A**utoMate file | Re-open the fmAutoMate file
 | `⌃⇧ O`    | Navigate to Layout **O**bject | Search for & select the layout object you need (IN DEV)
 | `⌃⇧ F`    | Navigate to Layout **F**ield  | Search for & select the layout field you need (IN DEV)
@@ -110,10 +110,10 @@ fmAutoMate uses `⌃⌥⌘` (`control` + `option` + `command`) for its seldom (m
 
 [ToDo]
 
-## fmAutomate's HotKeys 18.10.2022
+## fmAutomate's HotKeys Snapshot
 
-This is a snapshot of fmAutomate's HotKeys 18.10.2022.
+This is a snapshot of fmAutomate's HotKeys as of 2024-01-04.
 
 Note: HotKeys may change, we are still reviewing the landscape.
 
-<img width="764" alt="fmAutoMate_HotKeys" src="https://user-images.githubusercontent.com/1243002/196334093-bcc29dd0-6623-42d6-8c10-eed1a5b03823.png">
+![fmAutoMate_shortcuts_2024-01-04-min.png](images/fmAutoMate_shortcuts_2024-01-04-min.png)
