@@ -13,12 +13,6 @@ Moreover, with `⌃⌘ K` you can pop up **fmAutoMate's Extended HotKey dialog**
 
 ## Memorable HotKeys
 
-fmAutoMate's HotKeys have been designed to 
-
-- be easy to remember
-- harmonise with other apps & Hot Keys
-- maximise your productivity
-
 fmAutoMate has four combinations of modifier key it uses
 
 | For Action         | Use | Modifier Keys  |
@@ -27,6 +21,12 @@ fmAutoMate has four combinations of modifier key it uses
 | [Extended HotKeys](#fmautomates-extended-hotkeys--k)        | `⌃⌘ K` … | `control` + `command` + K, then some more keys
 | [Navigation HotKeys](#fmautomates-navigation-action-hotkeys-) | `⌃⇧`  | `control` + `shift` + key
 | [Seldom Hot>Keys](#fmautomates-seldom-action-hotkeys-)        | `⌃⌥⌘` | `control` + `option` + `command` + key
+
+fmAutoMate's HotKeys have been designed to 
+
+- be easy to remember
+- harmonise with other apps & Hot Keys
+- maximise your productivity
 
 Legend
 
@@ -38,7 +38,7 @@ Legend
 | `⌘`  | `command` |
 | `⏎`  | `return` |
 
-## fmAutoMate Main HotKeys `⌃⌘`
+## fmAutoMate's Main HotKeys `⌃⌘`
 
 fmAutoMate uses `⌃⌘` (`control` + `command`) for its main HotKey actions:
 
@@ -70,7 +70,7 @@ fmAutoMate uses `⌃⌘` (`control` + `command`) for its main HotKey actions:
 ||||
 | `⌃⌘ K`    | HotKeys | Show the HotKeys menu | HotKeys > Extended HotKeys
 
-## fmAutoMate Extended HotKeys `⌃⌘ K` 
+## fmAutoMate's Extended HotKeys `⌃⌘ K` 
 
 To show fmAutoMate's Extended HotKey Dialog press `⌃⌘ K`
 
@@ -104,15 +104,15 @@ fmAutoMate uses  `⌃⇧` (`control` + `shift`) for its navigation HotKey action
 | `⌃⇧ O`    | Navigate to Layout **O**bject | Search for & select the layout object you need (IN DEV)
 | `⌃⇧ F`    | Navigate to Layout **F**ield  | Search for & select the layout field you need (IN DEV)
 
-## fmAutoMate Seldom Action HotKeys `⌃⌥⌘` 
+## fmAutoMate's Seldom Action HotKeys `⌃⌥⌘` 
 
 fmAutoMate uses `⌃⌥⌘` (`control` + `option` + `command`) for its seldom (mostly inter-app) HotKey actions:
 
 [ToDo]
 
-## fmAutomate's HotKeys Snapshot
+## Snapshot of fmAutomate's HotKeys
 
-This is a snapshot of fmAutomate's HotKeys as of 2024-01-04.
+This is a snapshot of fmAutomate's main HotKeys as of 2024-01-04.
 
 Note: HotKeys may change, we are still reviewing the landscape.
 
