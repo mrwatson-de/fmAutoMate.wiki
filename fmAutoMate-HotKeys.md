@@ -17,9 +17,9 @@ fmAutoMate has four combinations of modifier key it uses
 
 | For Action         | Use | Modifier Keys  |
 |--------------------|:--------------:|----|
-| [Main HotKeys](#fmautomates-main-action-hotkeys-)             | `⌃⌘`  | `control` + `command` + key
+| [Main HotKeys](#fmautomates-main-hotkeys-)             | `⌃⌘`  | `control` + `command` + key
 | [Extended HotKeys](#fmautomates-extended-hotkeys--k)        | `⌃⌘ K` … | `control` + `command` + K, then some more keys
-| [Navigation HotKeys](#fmautomates-navigation-action-hotkeys-) | `⌃⇧`  | `control` + `shift` + key
+| [Navigation HotKeys](#fmautomates-navigation-hotkeys-) | `⌃⇧`  | `control` + `shift` + key
 | [Seldom Hot>Keys](#fmautomates-seldom-action-hotkeys-)        | `⌃⌥⌘` | `control` + `option` + `command` + key
 
 fmAutoMate's HotKeys have been designed to 
